@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bastien Duboeuf</title>
+  <meta name="description" content="Bastien Duboeuf — theoretical physicist at the Albert Einstein Institute (Potsdam). Supergravity, exceptional field theory, holography, neural network field theories and symbolic regression.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#supervision">Supervision</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="intro">
+      <!-- To add a photo: put photo.jpg in this folder and uncomment the next line -->
+      <!-- <img class="photo" src="photo.jpg" alt="Photo of Bastien Duboeuf"> -->
+      <div>
+        <h1>Bastien Duboeuf</h1>
+        <p class="role">Humboldt Postdoctoral Fellow · Max Planck Institute for Gravitational Physics (Albert Einstein Institute), Potsdam</p>
+        <p>
+          I am a theoretical physicist working on supergravity, exceptional field theory,
+          Kaluza–Klein compactifications and holography. I also develop machine-learning
+          methods for theoretical physics: neural network field theories and symbolic regression.
+        </p>
+        <p>
+          Since September 2025 I have been a member of the Quantum Gravity and Unified Theories
+          division at the AEI, funded by the Alexander von Humboldt Foundation and hosted by
+          Axel Kleinschmidt. I obtained my PhD in 2024 at ENS de Lyon under the supervision of
+          Henning Samtleben, with a thesis on <em>Exceptional Field Theory, Kaluza–Klein
+          Compactification and Holography</em>. Before that I studied physics at ENS Paris-Saclay
+          and ENS de Lyon.
+        </p>
+        <p class="links">
+          <a href="mailto:bastien.duboeuf@aei.mpg.de">Email</a>
+          <a href="https://scholar.google.com/citations?user=XyL6S20AAAAJ">Google Scholar</a>
+          <a href="https://inspirehep.net/literature?sort=mostrecent&amp;size=250&amp;page=1&amp;q=a%20duboeuf&amp;ui-citation-summary=true">INSPIRE</a>
+          <a href="https://github.com/BastD">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== RESEARCH ========== -->
+    <section id="research">
+      <h2>Research</h2>
+
+      <h3>Supergravity, exceptional field theory and holography</h3>
+      <p>
+        Compactifying 10- and 11-dimensional supergravity produces infinite towers of
+        Kaluza–Klein modes, whose masses and couplings encode, through the AdS/CFT
+        correspondence, the conformal dimensions and correlation functions of the dual field
+        theory. I develop the tools of exceptional field theory, for eg. to make it possible to go 
+        beyond consistent truncations, or compute cubic couplings in the bulk. 
+      </p>
+
+      <h3>Neural network field theories</h3>
+      <p>
+        Neural network field theories describe random fields through neural architectures, where
+        a distribution over network parameters induces a measure over field configurations. I
+        construct such ensembles numerically for interacting theories by imposing
+        Schwinger–Dyson identities in field space. These identities do not require the
+        normalisation of the measure and can also reveal errors in a trained ensemble.       
+      </p>
+
+      <h3>Machine learning and symbolic regression</h3>
+      <p>
+        Symbolic regression aims to recover exact analytic relations from data, which can then
+        be verified algebraically. Using annealed sequential Monte Carlo samplers, we obtained an
+        explicit analytic parametrisation of a new family of holographic conformal manifolds
+        around AdS<sub>3</sub>&nbsp;×&nbsp;<i>S</i><sup>3</sup>
+        (<a href="https://github.com/BastD/ASMC-SymReg-3dSugra">code</a>). I also use
+        Transformer models to reconstruct Dedekind eta-product structures from <i>q</i>-series
+        coefficients. The model proposes candidate expressions, which are then checked
+        algebraically.
+      </p>
+
+      <h3>Agentic research for theoretical physics <span class="tag">in progress</span></h3>
+      <p>
+        I am developing workflows in which AI agents built on large language models take part
+        in theoretical physics research: exploring the literature, carrying out symbolic and
+        numerical computations, and checking derivations and drafts. The aim is to understand
+        which parts of the research process these tools can reliably support, and how their
+        output can be verified.
+      </p>
+    </section>
+
+    <!-- ========== PUBLICATIONS ========== -->
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <ol class="pubs" reversed>
+        <li>
+          <span class="title">Numerical neural network field theory from Schwinger–Dyson identities</span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, F. Ruehle</span><br>
+          <span class="venue">Preprint (2026)</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2612.13464">arXiv:2612.13464</a>
+            <a href="https://github.com/BastD/NNFT_moment_matching">Code</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Minimal Massive Gravity Coupled to Higher Spins</span><br>
+          <span class="authors">F. Ciceri, N. S. Deger, <strong>B. Duboeuf</strong>, H. Samtleben</span><br>
+          <span class="venue">Preprint (2026)</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2608.00185">arXiv:2608.00185</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Machine learning the conformal manifold of holographic CFT<sub>2</sub>’s</span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, C. Eloy, G. Larios</span><br>
+          <span class="venue">JHEP 07 (2026) 016</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2511.02981">arXiv:2511.02981</a>
+            <a href="https://doi.org/10.1007/JHEP07(2026)016">DOI</a>
+            <a href="https://github.com/BastD/ASMC-SymReg-3dSugra">Code</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Consistent truncations and <i>G</i><sub>2</sub>-invariant AdS<sub>4</sub> solutions of <i>D</i>&nbsp;=&nbsp;11 supergravity</span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, M. Galli, E. Malek, H. Samtleben</span><br>
+          <span class="venue">Phys. Rev. D 111 (2025) 066007</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2412.13300">arXiv:2412.13300</a>
+            <a href="https://doi.org/10.1103/PhysRevD.111.066007">DOI</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Cubic and higher-order supergravity couplings for AdS vacua using Exceptional Field Theory</span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, E. Malek, H. Samtleben</span><br>
+          <span class="venue">JHEP 05 (2024) 214</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2311.00742">arXiv:2311.00742</a>
+            <a href="https://doi.org/10.1007/JHEP05(2024)214">DOI</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Holographic RG flow from the squashed to the round <i>S</i><sup>7</sup></span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, M. Galli, E. Malek, H. Samtleben</span><br>
+          <span class="venue">Phys. Rev. D 108 (2023) 086002</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2306.11789">arXiv:2306.11789</a>
+            <a href="https://doi.org/10.1103/PhysRevD.108.086002">DOI</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Kaluza–Klein spectrometry beyond consistent truncations: the squashed <i>S</i><sup>7</sup></span><br>
+          <span class="authors"><strong>B. Duboeuf</strong>, E. Malek, H. Samtleben</span><br>
+          <span class="venue">JHEP 04 (2023) 062</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2212.01135">arXiv:2212.01135</a>
+            <a href="https://doi.org/10.1007/JHEP04(2023)062">DOI</a>
+          </span>
+        </li>
+      </ol>
+
+      <h3>PhD thesis</h3>
+      <ul class="pubs plain-pubs">
+        <li>
+          <span class="title">Kaluza–Klein Compactification, Exceptional Geometry and Holography</span><br>
+          <span class="venue">PhD thesis, ENS de Lyon (2024)</span>
+          <span class="pub-links">
+            <a href="https://tel.archives-ouvertes.fr/tel-04727337v1">HAL</a>
+          </span>
+        </li>
+      </ul>
+
+      <h3>Earlier work in astrophysics</h3>
+      <ul class="pubs plain-pubs">
+        <li>
+          <span class="title">Measuring the Hubble Constant with Dark Neutron Star–Black Hole Mergers</span><br>
+          <span class="authors">B. Shiralilou, G. Raaijmakers, <strong>B. Duboeuf</strong>, S. Nissanke, F. Foucart, T. Hinderer, A. R. Williamson</span><br>
+          <span class="venue">Astrophys. J. 955 (2023) 149</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2207.11792">arXiv:2207.11792</a>
+            <a href="https://doi.org/10.3847/1538-4357/acf3dc">DOI</a>
+          </span>
+        </li>
+        <li>
+          <span class="title">Constraining the cosmic UV background at <i>z</i>&nbsp;&gt;&nbsp;3 with MUSE Lyman-α emission observations</span><br>
+          <span class="authors">S. G. Gallego, S. Cantalupo, S. Sarpas, <strong>B. Duboeuf</strong>, et al.</span><br>
+          <span class="venue">Mon. Not. Roy. Astron. Soc. 504 (2021) 16</span>
+          <span class="pub-links">
+            <a href="https://arxiv.org/abs/2103.09250">arXiv:2103.09250</a>
+            <a href="https://doi.org/10.1093/mnras/stab796">DOI</a>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ========== TEACHING ========== -->
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul class="plain">
+        <li><strong>AIMS South Africa</strong>, Cape Town (2025): Classical mechanics: Newtonian, Lagrangian and Hamiltonian formulations (lectures and tutorials, 30 h).</li>
+        <li><strong>ENS de Lyon</strong> (2021–2024): Mathematical methods for physics (L3), Symmetries and groups (M1), Electrodynamics and classical field theory (M1), and preparation for the <em>agrégation</em> (M2). 64 h per year.</li>
+        <li><strong>Oral examiner</strong> in French <em>classes préparatoires</em>: Lycée Condorcet, Paris (2018–2019) and Lycée Le Corbusier, Aubervilliers (2024–2025).</li>
+      </ul>
+    </section>
+
+    <!-- ========== SUPERVISION ========== -->
+    <section id="supervision">
+      <h2>Supervision</h2>
+      <ul class="plain">
+        <li><strong>Vincent Adamowicz</strong>, M1 internship, AEI (2026, 4 months): dualities in a non-Lorentzian limit of NS–NS supergravity.</li>
+        <li><strong>Organiser</strong> of the AEI Journal Club (since 2025).</li>
+      </ul>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:bastien.duboeuf@aei.mpg.de">bastien.duboeuf@aei.mpg.de</a><br>
+        Max Planck Institute for Gravitational Physics (Albert Einstein Institute)<br>
+        Am Mühlenberg 1, 14476 Potsdam, Germany
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Last updated: December 2026</p>
+  </footer>
+
+</body>
+</html>
